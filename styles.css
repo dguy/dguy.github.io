@@ -276,6 +276,10 @@ a {
   align-items: center;
 }
 
+.offer-card-text {
+  grid-template-columns: 1fr;
+}
+
 .offer-media {
   border-radius: 22px;
   overflow: hidden;
