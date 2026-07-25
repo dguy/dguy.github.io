@@ -566,6 +566,32 @@ a {
   font-weight: 600;
 }
 
+.offering-options {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem;
+  margin-top: 1rem;
+}
+
+.offering-option {
+  display: grid;
+  gap: 0.3rem;
+  padding: 1rem 1.1rem;
+  border-radius: 20px;
+  background: rgba(255, 255, 255, 0.52);
+  border: 1px solid rgba(50, 89, 77, 0.14);
+}
+
+.offering-option strong {
+  color: var(--accent-deep);
+  font-size: 1rem;
+}
+
+.offering-option span {
+  color: var(--muted);
+  line-height: 1.6;
+}
+
 .footer-space {
   height: 1rem;
 }
@@ -577,7 +603,8 @@ a {
   .offer-card-featured,
   .pricing-grid,
   .community-grid,
-  .detail-stack {
+  .detail-stack,
+  .offering-options {
     grid-template-columns: 1fr;
   }
 
